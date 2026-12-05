@@ -1,0 +1,8 @@
+﻿.vs/
+**/bin/
+**/obj/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/report_*.txt
+**/budget_export.json
